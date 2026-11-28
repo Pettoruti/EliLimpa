@@ -42,8 +42,10 @@ const WHOOSH = [require('./assets/sons/whoosh_1.wav'), require('./assets/sons/wh
 
 // Sensibilidade: força (em "g", além da gravidade) para disparar a pancada.
 const SENSIBILIDADE = { leve: 0.9, media: 1.5, forte: 2.3 };
-const INTERVALO_PANCADA_MS = 180;
-const INTERVALO_WHOOSH_MS = 400;
+const INTERVALO_PANCADA_MS = 350; // tempo mínimo entre duas pancadas
+const CALMA_MS = 60; // quanto tempo o celular precisa "acalmar" para liberar a próxima
+const DESTRAVA_MS = 700; // libera de qualquer jeito se o chacoalhar não parar
+const INTERVALO_WHOOSH_MS = 450;
 
 // Vários players por som, para as pancadas poderem se sobrepor quando chacoalha rápido.
 function criarPool(fonte, quantidade = 2) {
@@ -120,26 +122,61 @@ export default function App() {
   useEffect(() => {
     if (Platform.OS === 'web') return; // sensor só existe no celular
     Accelerometer.setUpdateInterval(16);
+
+    // Um chacoalhão tem DOIS picos de força: o arranque e a freada. Antes cada pico
+    // virava uma pancada ("tim, tim"). Agora, depois de uma pancada o detector fica
+    // travado até o celular "acalmar" e passar um tempo mínimo: um golpe = um som.
+    let travado = false;
+    let calmoDesde = 0;
+    let whooshPendente = null;
+
     const sub = Accelerometer.addListener(({ x, y, z }) => {
       // Força total menos a gravidade (1g) = quanto o celular está sendo sacudido.
       const forca = Math.abs(Math.sqrt(x * x + y * y + z * z) - 1);
       const agora = Date.now();
       const limite = SENSIBILIDADE[sensRef.current];
 
-      if (forca > limite && agora - ultimaPancada.current > INTERVALO_PANCADA_MS) {
+      if (travado) {
+        if (forca < limite * 0.4) {
+          if (!calmoDesde) calmoDesde = agora;
+        } else {
+          calmoDesde = 0;
+        }
+        const desdePancada = agora - ultimaPancada.current;
+        const acalmou = calmoDesde && agora - calmoDesde >= CALMA_MS;
+        if ((acalmou && desdePancada >= INTERVALO_PANCADA_MS) || desdePancada >= DESTRAVA_MS) {
+          travado = false;
+        }
+        return;
+      }
+
+      if (forca > limite) {
+        travado = true;
+        calmoDesde = 0;
         ultimaPancada.current = agora;
-        ultimoWhoosh.current = agora;
+        if (whooshPendente) {
+          clearTimeout(whooshPendente); // o movimento virou pancada: sem "vush" junto
+          whooshPendente = null;
+        }
         pancada(forca / limite);
       } else if (
-        forca > limite * 0.45 &&
+        forca > limite * 0.5 &&
+        !whooshPendente &&
         agora - ultimoWhoosh.current > INTERVALO_WHOOSH_MS &&
         agora - ultimaPancada.current > INTERVALO_WHOOSH_MS
       ) {
+        // Espera um instante: se o movimento crescer e virar pancada, o "vush" é cancelado.
         ultimoWhoosh.current = agora;
-        whoosh();
+        whooshPendente = setTimeout(() => {
+          whooshPendente = null;
+          whoosh();
+        }, 120);
       }
     });
-    return () => sub.remove();
+    return () => {
+      sub.remove();
+      if (whooshPendente) clearTimeout(whooshPendente);
+    };
   }, []);
 
   const rotacao = giro.interpolate({ inputRange: [0, 1], outputRange: ['0deg', '-28deg'] });
