@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+ <defs>
+  <linearGradient id="wood" x1="0" x2="1">
+   <stop offset="0" stop-color="#5a3318"/><stop offset=".35" stop-color="#a8682f"/>
+   <stop offset=".55" stop-color="#c98a45"/><stop offset="1" stop-color="#6b3d1c"/>
+  </linearGradient>
+  <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" stop-color="#5c636b"/><stop offset=".45" stop-color="#b9c1c9"/>
+   <stop offset=".7" stop-color="#e9eef2"/><stop offset="1" stop-color="#7d858d"/>
+  </linearGradient>
+  <linearGradient id="edge" x1="0" x2="1">
+   <stop offset="0" stop-color="#ffffff" stop-opacity="0"/><stop offset="1" stop-color="#ffffff"/>
+  </linearGradient>
+  <linearGradient id="leather" x1="0" x2="1">
+   <stop offset="0" stop-color="#2b1a10"/><stop offset=".5" stop-color="#5b3a22"/><stop offset="1" stop-color="#24150c"/>
+  </linearGradient>
+ </defs>
+ <g transform="translate(75 -15) rotate(-35 512 512)">
+  <!-- cabo -->
+  <rect x="478" y="250" width="68" height="700" rx="30" fill="url(#wood)"/>
+  <path d="M495 300 C505 450 488 600 500 900" stroke="#4a2a12" stroke-width="4" fill="none" opacity=".5"/>
+  <path d="M526 330 C518 480 532 640 520 880" stroke="#4a2a12" stroke-width="3" fill="none" opacity=".4"/>
+  <!-- empunhadura de couro -->
+  <g fill="url(#leather)">
+   <rect x="472" y="730" width="80" height="200" rx="20"/>
+  </g>
+  <g stroke="#1a0e07" stroke-width="5" opacity=".7">
+   <line x1="472" y1="760" x2="552" y2="745"/><line x1="472" y1="800" x2="552" y2="785"/>
+   <line x1="472" y1="840" x2="552" y2="825"/><line x1="472" y1="880" x2="552" y2="865"/>
+   <line x1="472" y1="920" x2="552" y2="905"/>
+  </g>
+  <!-- lâmina -->
+  <path d="M470 180 L470 330 C410 330 330 380 270 470 C240 360 230 230 260 110 C330 190 400 185 470 180 Z"
+        fill="url(#steel)" stroke="#3a3f45" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M262 118 C236 230 244 360 272 462" stroke="url(#edge)" stroke-width="16" fill="none" stroke-linecap="round" opacity=".9"/>
+  <!-- olho do machado e talão -->
+  <rect x="456" y="150" width="112" height="200" rx="18" fill="url(#steel)" stroke="#3a3f45" stroke-width="8"/>
+  <path d="M568 185 L640 200 L640 300 L568 315 Z" fill="#8e969e" stroke="#3a3f45" stroke-width="8" stroke-linejoin="round"/>
+  <circle cx="512" cy="200" r="11" fill="#3a3f45"/><circle cx="512" cy="300" r="11" fill="#3a3f45"/>
+  <path d="M300 170 C330 210 380 220 430 215" stroke="#fff" stroke-width="10" opacity=".35" fill="none" stroke-linecap="round"/>
+ </g>
+</svg>
