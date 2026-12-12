@@ -14,7 +14,7 @@ Bling: consultar só em leitura, salvo pedido explícito do Raul.
   - Vídeo-modelo de produto Eli Limpa (Enzmax), fixo x por canal: https://claude.ai/artifact/U6MKztg3WtEcdpWY1cidUi
   - Padrão de vídeo de produto: https://claude.ai/artifact/WJTVVSyTDWWBbRg3t9Pji2
   - Estudo `Viabilidade_Black_Lotus_Start_2026-11-26.xlsx` no Drive, aba TikTok Shop.
-- **Caderno geral de marketplaces:** `projetos/marketplaces/CADERNO-marketplaces.md` (PR #1) e `RESUMO-continuacao.md` (Amazon, Magalu e TikTok, 11/12).
+- **Caderno geral de marketplaces:** `projetos/marketplaces/CADERNO-marketplaces.md` (Amazon, Magalu e TikTok, 11/12).
 
 ## Prazos
 

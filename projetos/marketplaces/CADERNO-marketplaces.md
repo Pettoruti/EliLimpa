@@ -1,12 +1,17 @@
 # Caderno Marketplaces: Amazon, Magalu e TikTok Shop
 
-Situação em **02/12/2026**. Dados de produto conferidos no Bling nesta data (somente leitura, nada foi alterado).
+Situação em **11/12/2026** (dados de produto do Bling conferidos em 02/12, somente leitura, nada foi alterado).
 Substitui o antigo `RESUMO-continuacao.md`. Para continuar numa conversa nova, cole este caderno no início.
+O TikTok Shop tem caderno próprio, mais detalhado: `CADERNO-tiktok.md`.
 
 Cada marketplace tem três blocos: **Feito**, **Falta** e **Pendências** (o que depende de terceiros ou de uma decisão).
 
 ## Onde está tudo
 
+- **Amazon, fonte principal:** doc [Vendas] Amazon · Processo e cadastro: https://claude.ai/artifact/BrY1HJ6wwJGn2m95yMgQPK
+  Tem a tabela dos 10 SKUs, pendências, regras, exigências da Amazon e o diário até 11/12. Ler inteiro antes de pedir algo à Débora (WebSellers).
+- **Caderno Compras:** https://claude.ai/artifact/BSWkb4GAgYTk8siec69NQu
+- **Planilha de viabilidade da Amazon (página):** https://claude.ai/artifact/5Ec3Kqaanb1WYqYTptCUgo
 - **Caderno com bolinhas (checklist):** https://claude.ai/artifact/4V5JjgahCS351jNd4kLQYG
   - Coleção `tarefas`. Status: aberto, andamento, aguardando, bloqueado, feito.
   - Frentes: Base Bling, Amazon, Magalu, TikTok Shop, Site Nuvemshop, Shopee e Mercado Livre.
@@ -17,15 +22,16 @@ Cada marketplace tem três blocos: **Feito**, **Falta** e **Pendências** (o que
   - `amazon/Ficha_WebSellers_Amazon_ENVIO.xlsx`: ficha que vai para a WebSellers (cadastros novos e entradas em anúncio existente).
   - `amazon/Carta_Autorizacao_Enzmax_Klasta.docx`: modelo da carta (a assinada está no Drive).
   - `projetos/precos/precos_sugeridos_63_produtos.xlsx`: preços aprovados por canal.
-- **Drive:** `ELILIMPA/produtos/ENZMAX POTE 500GR/fabrica` guarda a carta assinada pela Klasta (25/11), a NF 4565 (96 potes a R$ 33), a FDS, os laudos ALS BA-LAM-1066 e 1067 e a consulta da ANVISA. A FDS do Tira Limo também está no Drive.
+- **Drive:** a fonte é `produtos › (pasta do produto) › Amazon`. A pasta "Amazon - WebSellers" é só espelho (uma subpasta por SKU).
+  `ELILIMPA/produtos/ENZMAX POTE 500GR/fabrica` guarda a carta assinada pela Klasta (25/11), a NF 4565 (96 potes a R$ 33), a FDS, os laudos ALS BA-LAM-1066 e 1067 e a consulta da ANVISA. A FDS do Tira Limo também está no Drive.
 
 ### Prazos por canal
 
 | Etapa | Amazon | Magalu e TikTok |
 |---|---|---|
-| 1 · Contas e documentos | feita | até 12/12 |
-| 2 · Integração no Bling | **até 03/12 (amanhã)** | até 09/01 |
-| 3 · Produto-teste no ar | **vendendo até 15/12** | até 16/01 |
+| 1 · Contas e documentos | feita | **até 12/12 (vencendo, nada iniciado)** |
+| 2 · Integração no Bling | feita em 07/12 | até 09/01 |
+| 3 · Produto-teste no ar | até 15/12 (o Raul não pressiona a WebSellers por esse prazo) | até 16/01 |
 | 4 · Catálogo completo | até 18/12 (fim do contrato da WebSellers) | até 30/01 |
 
 ---
@@ -34,12 +40,15 @@ Cada marketplace tem três blocos: **Feito**, **Falta** e **Pendências** (o que
 
 ### Regras combinadas
 
-- **Margem:** alvo de 15%, mínima de 6%. Simples Nacional de 4%. Preços terminam em ,90.
+- **Margem:** alvo de 15%, mínima de 6%; pode entrar com menos e ajustar o preço depois de ver as tarifas reais. Simples Nacional de 4%. Preços terminam em ,90.
+- **Na conta entram:** custo (com DIFAL de 6% em compra de fora de SP; o custo do Bling já costuma incluir), comissão, imposto de 4%, embalagem, frete/tarifa do canal e, na Amazon, Mais Vantagens de 2,5% a partir de R$ 40.
+- **Antes de escolher produto:** conferir o EAN no Verified by GS1 e o preço ATUAL no canal (mesmo produto, mesmo EAN).
+- **Mensagens para fornecedor ou consultoria:** curtas, um assunto só, sem agradecer por pedido.
 - **Antes de mexer em preço, publicar, excluir ou entrar em promoção:** pedir o ok do Raul.
 - **Produto só entra** com custo, preço, NCM, EAN, peso e medidas conferidos no Bling. O SKU no marketplace é o código do Bling.
 - **Só produto com fornecimento estável e em estoque.** A Lotus cortou o Embalixo sem aviso em 25/11.
 - **Kits** vão sem EAN, com pedido de isenção de GTIN.
-- **Padrão de nome:** quando a cor pode variar, usar "Cores Sortidas".
+- **Padrão de nome:** começa pelo tipo (ex.: "Papel Toalha Interfolhado…" x "Papel Higiênico Interfolhado (Cai-Cai)…"); quando a cor pode variar, usar "Cores Sortidas".
 - **Produtos perigosos** (ficam fora do DBA e precisam de atenção no transporte dos outros canais): álcool, aerossóis, cloro e hipoclorito, soda cáustica, ácidos e solventes.
 - **Embalagem real:** R$ 1,30 para 1 pote (caixa 10x10x20) e R$ 1,80 para o kit de 2 (caixa 10x10x35).
 
@@ -99,22 +108,32 @@ Cada marketplace tem três blocos: **Feito**, **Falta** e **Pendências** (o que
 - **WebSellers contratada** em 27/11: R$ 700 pagos em 2x de R$ 350 no cartão.
 - **Ficha de envio para a WebSellers** montada (`amazon/Ficha_WebSellers_Amazon_ENVIO.xlsx`), só com produtos em estoque.
 - **Planilha de custos** com o pedido da Start de 02/12 (FOB) e a viabilidade de cada oferta.
+- **WebSellers (Débora)** com acesso de administrador desde 04/12.
+- **Integração com o Bling** feita em 07/12 (canal "Amazon Marketplace 01"): pedidos, taxas, etiquetas e estoque do depósito Geral.
+- **Marcas aprovadas:** Bettanin (Fibra C10) e Premisse (Toalheiro, entra por estratégia de linha).
+- **Limpa Vidros Azulim** entrou: kit 3 a R$ 23,90 e kit 6 a R$ 44,90 (pasta 11), com as NFs Lotus 682675 e 794027. Imagens com fundo branco avisadas à Débora em 11/12, 16h18.
+
+### Situação da primeira leva (11/12)
+
+- **Aguardando a Amazon:** Azulim (pediu recurso de novo ao cadastrar), Leal 30L/50L e Enzmax (fotos reais enviadas; o Enzmax é o mais vendido e fica com a WebSellers).
+- **Fora:** Toppel (EAN fora da GS1), espanadores N30 e N40 (marca Shangrila sem registro) e Percarbonato (só FBA e dá prejuízo).
+- **Segunda leva** (depois, pela própria Eli Limpa): kits de panos, sabonete Premisse 5L, mops Perfect e itens da Start do pedido de 02/12.
+
+As tabelas abaixo são o plano de 02/12; onde divergirem, vale a situação acima.
 
 ### Falta
 
-1. **Integração no Bling (prazo 03/12):**
-   - conectar a Amazon no Bling (Preferências › Integrações › Amazon, com o login da Seller Central);
-   - mapear depósito, lista de preço e categorias;
-   - configurar o envio da NF-e (XML/chave).
-2. **Seller Central:**
+1. **Integração no Bling:** conferir a lista de preço e a NF-e no primeiro pedido.
+2. **Regravar o vídeo 360° do Limpa Vidros** (com o Raul).
+3. **Seller Central:**
    - conferir se o endereço do DBA é a Av. Santo Amaro, 3180;
    - buscar o ASIN B09YT1N17X para o Enzmax (o EAN 7898925601005 não achou anúncio);
    - entrar nos anúncios do Espanador N30 (B077XLL1WD) e do Balde 20L (B091HS3P6R).
-3. **Produto-teste vendendo até 15/12.** Candidatos: Enzmax no B09YT1N17X ou Espanador N30 no B077XLL1WD.
-4. **Ativar no Bling** os kits 19455-K3, 16948-K3 e 16277-K3 antes de publicar.
-5. **Fotos dos kits** que faltam: Alumil K3 e os sabonetes Premisse K2 (o Pêssego e Damasco não tem nenhuma foto).
-6. **Brand Registry**, depois do protocolo no INPI.
-7. **Catálogo completo** até 18/12.
+4. **Produto-teste vendendo até 15/12.** Candidato: Enzmax no B09YT1N17X (o Espanador N30 saiu por falta de registro da marca).
+5. **Ativar no Bling** os kits 19455-K3, 16948-K3 e 16277-K3 antes de publicar.
+6. **Fotos dos kits** que faltam: Alumil K3 e os sabonetes Premisse K2 (o Pêssego e Damasco não tem nenhuma foto).
+7. **Brand Registry**, depois do protocolo no INPI.
+8. **Catálogo completo** até 18/12.
 
 ### Cadastros novos pela WebSellers (ficha de envio)
 
@@ -170,6 +189,12 @@ No FBA soma-se a armazenagem de R$ 75 por m³ por mês.
 - **Escolha de produto:** marca que não está na Amazon contra um líder forte não compensa anúncio novo (Leal contra Bettanin/Embalixo, Leve Brisa contra Pato). O melhor achado é produto que já tem anúncio a preço alto: entrar no anúncio existente.
 - **Concorrência do Enzmax (19/11):** B09YT1N17X a R$ 57 (851 avaliações, 3 vendedores), B0G83GT377 a R$ 65,45, kit 2 a R$ 99,65, kit 3 a R$ 132,90, todos no FBA. Para competir, o custo precisa cair para perto de R$ 25–28.
 
+### Compras ligadas
+
+- **Start:** pedido de 02/12, R$ 1.594,56, 18 caixas, 237 kg, FOB, boleto 14/21/28, chega até 17/12. Lançar os custos no Bling quando a NF chegar.
+- **Klasta (Enzmax):** custo R$ 34,98 com DIFAL; aguardando o preço por volume.
+- **DIFAL de outubro:** guia de R$ 1.289,54, vence 28/12.
+
 ---
 
 ## Magalu
@@ -201,6 +226,10 @@ No FBA soma-se a armazenagem de R$ 75 por m³ por mês.
 ---
 
 ## TikTok Shop
+
+Detalhes, tarifas e próximas ações em `CADERNO-tiktok.md` (11/12). Nada iniciado.
+
+- **Tarifas:** abaixo de R$ 50, 10% + R$ 4 por item; a partir de R$ 50, 6% + R$ 6; Programa de Taxas de Envio 6% (teto R$ 50); afiliados 5% a 15%.
 
 ### Feito
 
@@ -242,3 +271,8 @@ No FBA soma-se a armazenagem de R$ 75 por m³ por mês.
 - **Ao abrir:** dizer "abrir caderno X". O Claude responde com onde parou, as 3 próximas ações e o que espera de terceiros.
 - **Se o assunto mudar de departamento:** o Claude avisa e anota no caderno certo antes de seguir.
 - **Ao fechar:** gravar aqui o que foi feito e o que ficou pendente, com a data.
+
+## Diário
+
+- **02/12/2026:** caderno único criado (Amazon, Magalu e TikTok), com o cadastro do Bling conferido.
+- **11/12/2026:** juntado ao resumo de continuação de 11/12 (Amazon integrada ao Bling, primeira leva, compras ligadas) e ao caderno do TikTok.
